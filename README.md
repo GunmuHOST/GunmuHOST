@@ -1,9 +1,5 @@
 ## Hi there 👋
-
-这个人不会写项目，之后发些 issue。
-
 ## 大事祭
-
 2025/03/19 Joined GitHub
 
 2026/01/05 First Issue
