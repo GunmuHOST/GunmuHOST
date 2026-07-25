@@ -1,7 +1,5 @@
 ## Hi there 👋
 
-<i class="loading icon">旋转</i>
-
 ## 大事祭
 2025/03/19 Joined GitHub
 
