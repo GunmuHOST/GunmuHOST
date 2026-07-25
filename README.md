@@ -1,5 +1,20 @@
 ## Hi there 👋
 
+这个人不会写项目，之后发些 issue。
+
+## 大事祭
+
+2025/03/19 Joined GitHub
+
+2026/01/05 First Issue
+
+2026/07/08 Second Issue
+
+2026/07/20 Get an Emoji
+
+```markdown
+## Hi there 👋
+
 <!--
 **GunmuHOST/GunmuHOST** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
@@ -14,3 +29,4 @@ Here are some ideas to get you started:
 - 😄 Pronouns: ...
 - ⚡ Fun fact: ...
 -->
+```
