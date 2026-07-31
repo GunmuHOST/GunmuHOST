@@ -9,6 +9,8 @@
 
 2026/07/20 Get an Emoji
 
+2026/07/31 My Fist repo
+
 ```markdown
 ## Hi there 👋
 
